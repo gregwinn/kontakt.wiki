@@ -13,7 +13,7 @@ __Example__
 ```
 Kontakt::Venue.list
 ```
-
+----
 #### Venue.create("name", "description", {options})
 http://docs.kontakt.io/rest-api/stable/resources/#venue-create-new-venue
 Allows you to create a new Venue.
