@@ -5,3 +5,5 @@ This Ruby Gem is intended for Kontakt API use only. This Gem is a wrapper based 
 ## Resources
 Each class is named after a Kontakt API resource, and is always preceded by the module name `Kontakt::CLASS.METHOD`.
 
+* [Venue](https://github.com/gregwinn/kontakt/wiki/Venue)
+
