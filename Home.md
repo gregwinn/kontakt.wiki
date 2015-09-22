@@ -8,6 +8,7 @@ Each class is named after a Kontakt API resource, and is always preceded by the 
 * [Analytics](https://github.com/gregwinn/kontakt/wiki/Analytics)
 * [Config](https://github.com/gregwinn/kontakt/wiki/Config)
 * [Device](https://github.com/gregwinn/kontakt/wiki/Device)
+* [Firmware](https://github.com/gregwinn/kontakt/wiki/Firmware)
 * [Venue](https://github.com/gregwinn/kontakt/wiki/Venue)
 
 
