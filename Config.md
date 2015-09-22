@@ -7,6 +7,8 @@ Beacons in range of a Cloud Beacon will be updated when the Cloud Beacon connect
 
 If a pending config exists for a device, a further create operation will overwrite the pending config.
 
+----
+
 #### Config.pending("deviceType")
 http://docs.kontakt.io/rest-api/early-access/resources/#config-get-pending-configs
 List all pending configurations for Devices
