@@ -20,6 +20,17 @@ Kontakt::Config.pending("cloud_beacon")
 
 ----
 
+#### Config.pending_by_id("uniqueId")
+http://docs.kontakt.io/rest-api/early-access/resources/#config-get-pending-configs-by-uniqueid
+List all pending configurations for Device
+
+__Example__
+```
+Kontakt::Config.pending_by_id("y0L0")
+```
+
+----
+
 #### Config.create("uniqueId", "deviceType", options = {})
 http://docs.kontakt.io/rest-api/early-access/resources/#config-create-config
 Create a new configuration for devices. After sending this request (if not a cloud_beacon) the device will not be updated until the beacon is seen by a cloud.
