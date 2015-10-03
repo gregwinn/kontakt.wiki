@@ -17,3 +17,14 @@ __Example__
 ```
 Kontakt::Config.pending("cloud_beacon")
 ```
+
+----
+
+#### Config.create("uniqueId", "deviceType", options = {})
+http://docs.kontakt.io/rest-api/early-access/resources/#config-create-config
+Create a new configuration for devices. After sending this request (if not a cloud_beacon) the device will not be updated until the beacon is seen by a cloud.
+
+__Example__
+```
+Kontakt::Config.create("y0lO", "beacon", {minor: 3511, major: 700, txPower: 2})
+```
